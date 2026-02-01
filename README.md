@@ -1,7 +1,5 @@
 # Edu Platform (Spring Boot + JPA + PostgreSQL)
 
-Учебная платформа: курсы, модули, уроки, задания, тесты, записи студентов.
-
 ## Стек
 Java 17, Spring Boot 3, Spring Data JPA, Hibernate, PostgreSQL, Testcontainers, Maven.
 
